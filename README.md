@@ -1,6 +1,8 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Group-Relay&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Group-Relay banner" />
 # MuseAi-Group-Relay
+![Group Relay hero banner](assets/hero.svg)
+
 > Relay Room — a Cloudflare Worker + D1 shared, moderated chat room with channels, threads, attachments, and push.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)

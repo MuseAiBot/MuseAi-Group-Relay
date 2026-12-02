@@ -1,5 +1,13 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Group-Relay&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Group-Relay banner" />
+
+
+## Screenshots
+
+![MuseAi Group Relay hero](assets/relay-hero.png)
+
+![MuseAi Group Relay promo](assets/relay-promo-coffee.png)
+
 # MuseAi-Group-Relay
 ![Group Relay hero banner](assets/hero.svg)
 

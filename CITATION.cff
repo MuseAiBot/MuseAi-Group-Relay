@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Group-Relay
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Relay Room — a Cloudflare Worker + D1 shared, moderated chat room with channels, threads, attachments, and push."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Group-Relay"
+url: "https://museaibot.github.io/MuseAi-Group-Relay/"
+license: MIT
+keywords:
+  - group
+  - relay
+  - muse-ai
+  - museaibot
